@@ -2,8 +2,6 @@
 
 > Memorable developer positioning.
 
-**Theme:** Neon · **Style:** Creative · **Agent:** Full-Stack Engineer
-
 ## Header
 > Editing this section in the inspector.
 Hi, I'm **ItsmeHaans**. 
