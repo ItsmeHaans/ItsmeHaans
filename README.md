@@ -13,42 +13,34 @@ Hi, I'm **ItsmeHaans**.
     <img src="https://www.gitskins.com/api/section/hero?username=ItsmeHaans&theme=neon" alt="ItsmeHaans hero section" />
   </picture>
 </p>
-## About Me
-Shapes the short profile story and positioning.
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/about?username=ItsmeHaans&theme=neon&mode=light" />
     <img src="https://www.gitskins.com/api/section/about?username=ItsmeHaans&theme=neon" alt="ItsmeHaans about section" />
   </picture>
 </p>
-## Skills
-Selected stack and skill badges will be generated from the GitHub profile and README strategy.
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=ItsmeHaans&theme=neon&mode=light" />
     <img src="https://www.gitskins.com/api/section/stack?username=ItsmeHaans&theme=neon" alt="ItsmeHaans stack section" />
   </picture>
 </p>
-## GitHub Stats
-GitSkins stat widgets will use the **Neon** theme.
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=ItsmeHaans&theme=neon&mode=light" />
     <img src="https://www.gitskins.com/api/section/stats?username=ItsmeHaans&theme=neon" alt="ItsmeHaans stats section" />
   </picture>
 </p>
-## Projects
-Highlights repositories as proof of work.
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=ItsmeHaans&theme=neon&mode=light" />
     <img src="https://www.gitskins.com/api/section/projects?username=ItsmeHaans&theme=neon" alt="ItsmeHaans projects section" />
   </picture>
 </p>
-## Heatmap
-Animated year-long contribution calendar.
-## Connect
-Contact and social links will appear here.
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/social?username=ItsmeHaans&theme=neon&mode=light" />
